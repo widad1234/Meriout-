@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الملف الشخصي - نسخة إنستغرام HTML</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <header class="top-nav">
+    <div class="container">
+      <button class="icon-btn" aria-label="تبديل السمة" title="تبديل السمة" data-action="toggle-theme"><i data-feather="moon"></i></button>
+      <a href="./" class="brand">InstaClone</a>
+      <div class="search"><input type="search" placeholder="بحث" aria-label="بحث"></div>
+      <nav class="nav-actions">
+        <a class="icon-btn" href="messages.html" aria-label="الرسائل"><i data-feather="send"></i></a>
+        <a class="icon-btn" href="profile.html" aria-label="الملف الشخصي"><img class="avatar" src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&q=60" alt="صورة الحساب"></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:16px 0">
+    <section class="profile-header">
+      <img class="avatar" src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=300&q=60" alt="moh_dev">
+      <div>
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+          <h2 style="margin:0">moh_dev</h2>
+          <div class="profile-actions">
+            <button class="btn primary">متابعة</button>
+            <button class="btn">رسالة</button>
+            <button class="btn" title="المزيد"><i data-feather="more-horizontal"></i></button>
+          </div>
+        </div>
+        <div class="profile-stats">
+          <div class="stat">المنشورات <span class="num">128</span></div>
+          <div class="stat">المتابعون <span class="num">4,512</span></div>
+          <div class="stat">يتابع <span class="num">341</span></div>
+        </div>
+        <div class="bio" style="margin-top:8px">
+          <div><b>محمد علي</b> • مطوّر واجهات</div>
+          <div class="muted">أشارك تجاربي في التصميم والبرمجة</div>
+          <a class="link" href="https://example.com">example.com</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights">
+      <div class="highlight">
+        <div class="circle"><img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=100&q=60" alt=""></div>
+        <div class="title">عمل</div>
+      </div>
+      <div class="highlight">
+        <div class="circle"><img src="https://images.unsplash.com/photo-1520975922284-429fdbccb534?w=100&q=60" alt=""></div>
+        <div class="title">سفر</div>
+      </div>
+      <div class="highlight">
+        <div class="circle"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&q=60" alt=""></div>
+        <div class="title">أكل</div>
+      </div>
+    </section>
+
+    <nav class="tabs">
+      <a class="active" href="#"><i data-feather="grid"></i> المنشورات</a>
+      <a href="#"><i data-feather="film"></i> الريلز</a>
+      <a href="#"><i data-feather="user"></i> الإشارات</a>
+    </nav>
+
+    <section class="grid" style="margin-top:16px">
+      <div class="tile"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1520975922284-429fdbccb534?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=60" alt=""></div>
+      <div class="tile"><img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?w=800&q=60" alt=""></div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="container">
+      <a href="index.html" aria-label="الرئيسية"><i data-feather="home"></i></a>
+      <a href="explore.html" aria-label="استكشاف"><i data-feather="search"></i></a>
+      <a href="post.html" aria-label="منشور جديد"><i data-feather="plus-square"></i></a>
+      <a href="#" aria-label="الإشعارات"><i data-feather="heart"></i></a>
+      <a href="profile.html" aria-label="الملف الشخصي"><i data-feather="user"></i></a>
+    </div>
+  </nav>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

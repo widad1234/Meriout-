@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الرسائل - نسخة إنستغرام HTML</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+<header class="top-nav">
+  <div class="container">
+    <button class="icon-btn" aria-label="تبديل السمة" title="تبديل السمة" data-action="toggle-theme"><i data-feather="moon"></i></button>
+    <a href="./" class="brand">InstaClone</a>
+    <div class="search"><input type="search" placeholder="بحث في الرسائل" aria-label="بحث"></div>
+    <nav class="nav-actions">
+      <a class="icon-btn" href="messages.html" aria-label="الرسائل"><i data-feather="send"></i></a>
+      <a class="icon-btn" href="profile.html" aria-label="الملف الشخصي"><img class="avatar" src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&q=60" alt="صورة الحساب"></a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding:16px 0">
+  <section class="messages">
+    <aside class="thread-list">
+      <div class="thread-item">
+        <img class="avatar" src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=100&q=60" alt="Ahmed">
+        <div style="flex:1">
+          <div class="name">Ahmed</div>
+          <div class="preview">تم: عظيم! نلتقي غدًا</div>
+        </div>
+        <span class="badge">2</span>
+      </div>
+      <div class="thread-item">
+        <img class="avatar" src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?w=100&q=60" alt="Sara">
+        <div style="flex:1">
+          <div class="name">Sara</div>
+          <div class="preview">موافق 👍</div>
+        </div>
+      </div>
+      <div class="thread-item">
+        <img class="avatar" src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=100&q=60" alt="Lina">
+        <div style="flex:1">
+          <div class="name">Lina</div>
+          <div class="preview">أرسلت صورة</div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="chat">
+      <div class="head">
+        <img class="avatar" src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=100&q=60" alt="">
+        <div style="font-weight:700">Ahmed</div>
+        <div class="muted" style="margin-inline-start:auto">نشط الآن</div>
+      </div>
+      <div class="messages-area">
+        <div class="bubble">أهلًا محمد! كيف الحال؟</div>
+        <div class="bubble me">أهلًا أحمد، كله تمام الحمدلله 😊</div>
+        <div class="bubble">هل تنضم للمكالمة اليوم؟</div>
+      </div>
+      <div class="composer">
+        <input type="text" placeholder="اكتب رسالة..." aria-label="اكتب رسالة">
+        <button class="btn primary">إرسال</button>
+      </div>
+    </section>
+  </section>
+</main>
+
+<nav class="bottom-nav">
+  <div class="container">
+    <a href="index.html" aria-label="الرئيسية"><i data-feather="home"></i></a>
+    <a href="explore.html" aria-label="استكشاف"><i data-feather="search"></i></a>
+    <a href="post.html" aria-label="منشور جديد"><i data-feather="plus-square"></i></a>
+    <a href="#" aria-label="الإشعارات"><i data-feather="heart"></i></a>
+    <a href="profile.html" aria-label="الملف الشخصي"><i data-feather="user"></i></a>
+  </div>
+</nav>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
