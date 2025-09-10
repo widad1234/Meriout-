@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الصفحة الرئيسية - نسخة إنستغرام HTML</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <header class="top-nav">
+    <div class="container">
+      <button class="icon-btn" aria-label="تبديل السمة" title="تبديل السمة" data-action="toggle-theme"><i data-feather="moon"></i></button>
+      <a href="./" class="brand" aria-label="الصفحة الرئيسية">InstaClone</a>
+      <div class="search">
+        <input type="search" placeholder="بحث" aria-label="بحث">
+      </div>
+      <nav class="nav-actions">
+        <a class="icon-btn" href="messages.html" aria-label="الرسائل"><i data-feather="send"></i></a>
+        <a class="icon-btn" href="profile.html" aria-label="الملف الشخصي"><img class="avatar" src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&q=60" alt="صورة الحساب"></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="main">
+      <div class="stories card">
+        <div class="story" data-story="https://images.unsplash.com/photo-1520975922284-429fdbccb534?w=800&q=60">
+          <div class="ring"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=60" alt="قصة" loading="lazy"></div>
+          <div class="name">قصتي</div>
+        </div>
+        <div class="story" data-story="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=800&q=60">
+          <div class="ring"><img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=200&q=60" alt="Ahmed" loading="lazy"></div>
+          <div class="name">أحمد</div>
+        </div>
+        <div class="story" data-story="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?w=800&q=60">
+          <div class="ring"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=200&q=60" alt="Sara" loading="lazy"></div>
+          <div class="name">سارة</div>
+        </div>
+        <div class="story" data-story="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&q=60">
+          <div class="ring"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=200&q=60" alt="Lina" loading="lazy"></div>
+          <div class="name">لينا</div>
+        </div>
+        <div class="story" data-story="https://images.unsplash.com/photo-1576003606647-fd2fdf9ae4c1?w=800&q=60">
+          <div class="ring"><img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=200&q=60" alt="Omar" loading="lazy"></div>
+          <div class="name">عمر</div>
+        </div>
+      </div>
+
+      <div class="feed">
+        <article class="post card">
+          <header class="header">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=60" alt="صورة أحمد">
+            <div class="meta">
+              <div class="user">ahmad.design</div>
+              <div class="place">القاهرة، مصر</div>
+            </div>
+            <button class="icon-btn more" aria-label="المزيد"><i data-feather="more-horizontal"></i></button>
+          </header>
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&q=60" alt="صورة المنشور">
+          </div>
+          <div class="actions">
+            <div class="left-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false" aria-label="إعجاب"><i data-feather="heart"></i></button>
+              <a class="icon-btn" href="post.html" aria-label="تعليق"><i data-feather="message-circle"></i></a>
+              <button class="icon-btn" aria-label="مشاركة"><i data-feather="send"></i></button>
+            </div>
+            <div class="right-actions">
+              <button class="icon-btn save-btn" data-saved="false" aria-label="حفظ"><i data-feather="bookmark"></i></button>
+            </div>
+          </div>
+          <div class="likes">أعجب <b>1,248</b> شخصًا</div>
+          <div class="caption"><span class="user">ahmad.design</span> لحظات ذهبية عند الغروب 🌅</div>
+          <div class="comments">
+            <div><span class="user">sara.art</span> روووعة!</div>
+            <div><span class="user">mohamed</span> ألوان مذهلة 👏</div>
+          </div>
+          <div class="add-comment">
+            <input type="text" placeholder="أضف تعليقًا..." aria-label="أضف تعليقًا">
+            <button>نشر</button>
+          </div>
+        </article>
+
+        <article class="post card">
+          <header class="header">
+            <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=60" alt="صورة سارة">
+            <div class="meta">
+              <div class="user">sara.food</div>
+              <div class="place">دبي، الإمارات</div>
+            </div>
+            <button class="icon-btn more" aria-label="المزيد"><i data-feather="more-horizontal"></i></button>
+          </header>
+          <div class="media">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=1200&q=60" alt="صورة المنشور">
+          </div>
+          <div class="actions">
+            <div class="left-actions">
+              <button class="icon-btn like-btn" data-liked="false" aria-pressed="false" aria-label="إعجاب"><i data-feather="heart"></i></button>
+              <a class="icon-btn" href="post.html" aria-label="تعليق"><i data-feather="message-circle"></i></a>
+              <button class="icon-btn" aria-label="مشاركة"><i data-feather="send"></i></button>
+            </div>
+            <div class="right-actions">
+              <button class="icon-btn save-btn" data-saved="false" aria-label="حفظ"><i data-feather="bookmark"></i></button>
+            </div>
+          </div>
+          <div class="likes">أعجب <b>932</b> شخصًا</div>
+          <div class="caption"><span class="user">sara.food</span> أفضل برجر تذوقته هذا العام 😋🍔</div>
+          <div class="comments">
+            <div><span class="user">ali</span> جوعتينا!</div>
+          </div>
+          <div class="add-comment">
+            <input type="text" placeholder="أضف تعليقًا..." aria-label="أضف تعليقًا">
+            <button>نشر</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <div class="profile-mini card">
+        <img class="avatar" src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=100&q=60" alt="صورتك">
+        <div class="name">moh_dev</div>
+        <a class="follow-btn" href="profile.html" style="margin-inline-start:auto">عرض الملف</a>
+      </div>
+
+      <div class="card suggestions">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div class="muted">اقتراحات لك</div>
+          <a href="explore.html" class="follow-btn">عرض الكل</a>
+        </div>
+        <div class="suggest-item">
+          <img class="avatar" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?w=100&q=60" alt="A">
+          <div style="flex:1">
+            <div class="name">coding.daily</div>
+            <div class="muted">يتابعك ahmad.design</div>
+          </div>
+          <button class="follow-btn">متابعة</button>
+        </div>
+        <div class="suggest-item">
+          <img class="avatar" src="https://images.unsplash.com/photo-1544717305-996b815c338c?w=100&q=60" alt="B">
+          <div style="flex:1">
+            <div class="name">ui.tricks</div>
+            <div class="muted">جديد على إنستا</div>
+          </div>
+          <button class="follow-btn">متابعة</button>
+        </div>
+        <div class="suggest-item">
+          <img class="avatar" src="https://images.unsplash.com/photo-1554151228-14d9def656e4?w=100&q=60" alt="C">
+          <div style="flex:1">
+            <div class="name">travel.now</div>
+            <div class="muted">يتابعك شخصان</div>
+          </div>
+          <button class="follow-btn">متابعة</button>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <nav class="bottom-nav">
+    <div class="container">
+      <a href="index.html" aria-label="الرئيسية"><i data-feather="home"></i></a>
+      <a href="explore.html" aria-label="استكشاف"><i data-feather="search"></i></a>
+      <a href="post.html" aria-label="منشور جديد"><i data-feather="plus-square"></i></a>
+      <a href="#" aria-label="الإشعارات"><i data-feather="heart"></i></a>
+      <a href="profile.html" aria-label="الملف الشخصي"><i data-feather="user"></i></a>
+    </div>
+  </nav>
+
+  <div class="story-viewer">
+    <div class="story-content">
+      <div class="story-progress"><div class="bar"></div></div>
+      <img alt="قصة" src="" style="width:100%;height:100%;object-fit:cover">
+      <div class="story-footer">
+        <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=60" alt="avatar">
+        <input placeholder="إرسال رسالة" aria-label="إرسال رسالة">
+        <button class="icon-btn"><i data-feather="send"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
