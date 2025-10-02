@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>لعبة اصطياد الأسماك | Fishing Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1 class="title">لعبة اصطياد الأسماك</h1>
+      <div class="hud">
+        <div class="hud-item">النتيجة: <span id="score">0</span></div>
+        <div class="hud-item">الوقت: <span id="time">60</span>s</div>
+      </div>
+    </header>
+
+    <main class="game-container">
+      <div class="overlay" id="overlay">
+        <div class="card" id="menu">
+          <h2>ابدأ اللعب</h2>
+          <p>حرك القارب بالأسهم يمين/يسار أو A / D. اضغط مسافة لإنزال الخطاف وإمساك السمك.</p>
+          <button id="startBtn" class="btn primary">ابدأ</button>
+        </div>
+        <div class="card hidden" id="gameover">
+          <h2>انتهت اللعبة</h2>
+          <p>نتيجتك: <strong id="finalScore">0</strong></p>
+          <div class="actions">
+            <button id="restartBtn" class="btn primary">العب مجددًا</button>
+            <button id="menuBtn" class="btn">القائمة</button>
+          </div>
+        </div>
+      </div>
+
+      <canvas id="gameCanvas" width="960" height="540" aria-label="لوحة اللعبة" role="img"></canvas>
+
+      <div class="controls">
+        <button id="leftBtn" class="btn">◀</button>
+        <button id="hookBtn" class="btn primary">⚓</button>
+        <button id="rightBtn" class="btn">▶</button>
+      </div>
+
+      <section class="howto">
+        <h3>طريقة اللعب</h3>
+        <ul>
+          <li>حرك القارب يمينًا ويسارًا.</li>
+          <li>اضغط مسافة أو زر ⚓ لإنزال الخطاف.</li>
+          <li>اصطد أكبر عدد من الأسماك قبل انتهاء الوقت.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
